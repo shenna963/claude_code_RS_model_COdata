@@ -1,0 +1,38 @@
+# Data directories (large satellite/model files)
+AIRS/*.nc
+AIRS/*.hdf
+AIRS/*.h5
+AIRS/*.he5
+CrIS/*.nc
+CrIS/*.hdf
+CrIS/*.h5
+ECMWF/*.nc
+ECMWF/*.hdf
+IAIS/*.nc
+IAIS/*.hdf
+MERRA2/*.nc
+MERRA2/*.hdf
+TCCON/*.nc
+TCCON/*.hdf
+Tropomi/*.nc
+Tropomi/*.hdf
+mopitt_data/*.hdf
+mopitt_data/*.he5
+mopitt_data/*.nc
+
+# Figures
+**/figures/
+
+# Large Excel exports
+*.xlsx
+
+# Video
+视频/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
